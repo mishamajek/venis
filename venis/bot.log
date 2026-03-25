@@ -1,0 +1,954 @@
+2026-03-15 11:20:54,090 - __main__ - INFO - ✅ Компоненты инициализированы
+2026-03-15 11:20:54,197 - __main__ - INFO - 🚀 Запуск polling...
+2026-03-15 11:20:54,199 - __main__ - INFO - 🔄 Бот запускается...
+2026-03-15 11:21:14,661 - __main__ - INFO - ✅ Бот @ainocensurebot успешно подключен
+2026-03-15 11:21:18,710 - __main__ - ERROR - Unexpected error in safe_send: Telegram server says - Bad Request: chat not found
+2026-03-15 11:21:21,856 - __main__ - ERROR - Unexpected error in safe_send: Telegram server says - Bad Request: chat not found
+2026-03-15 11:21:26,616 - __main__ - ERROR - Unexpected error in safe_send: Telegram server says - Bad Request: chat not found
+2026-03-15 11:21:26,618 - aiogram.dispatcher - INFO - Start polling
+2026-03-15 11:21:33,882 - aiogram.dispatcher - INFO - Run polling for bot @ainocensurebot id=8569473872 - 'NoRules AI | Нейросеть без ограничений'
+2026-03-15 11:25:43,186 - __main__ - ERROR - Network error: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 11:25:52,440 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 11:25:52,441 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 11:26:44,246 - __main__ - ERROR - Network error: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 11:27:04,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 11:27:04,305 - aiogram.dispatcher - WARNING - Sleep for 1.289924 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 11:27:46,305 - __main__ - ERROR - Network error: HTTP Client says - Request timeout error
+2026-03-15 11:27:46,315 - aiogram.event - INFO - Update id=977673022 is handled. Duration 184049 ms by bot id=8569473872
+2026-03-15 11:28:05,673 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 11:28:05,673 - aiogram.dispatcher - WARNING - Sleep for 1.777587 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 11:29:07,568 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 11:29:07,569 - aiogram.dispatcher - WARNING - Sleep for 2.304232 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 11:30:10,047 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 11:30:10,048 - aiogram.dispatcher - WARNING - Sleep for 2.893034 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 11:30:26,154 - aiogram.dispatcher - INFO - Connection established (tryings = 5, bot id = 8569473872)
+2026-03-15 11:31:26,304 - __main__ - ERROR - Network error: HTTP Client says - Request timeout error
+2026-03-15 11:31:27,018 - __main__ - ERROR - Network error: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 11:32:27,389 - __main__ - ERROR - Network error: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 11:32:28,081 - __main__ - ERROR - Network error: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 11:32:34,480 - aiogram.event - INFO - Update id=977673024 is handled. Duration 128280 ms by bot id=8569473872
+2026-03-15 11:33:29,455 - __main__ - ERROR - Network error: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 11:33:29,473 - aiogram.event - INFO - Update id=977673023 is handled. Duration 183314 ms by bot id=8569473872
+2026-03-15 11:34:38,306 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 11:34:38,309 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 11:35:39,384 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 11:35:39,385 - aiogram.dispatcher - WARNING - Sleep for 1.346613 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 11:36:40,788 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 11:36:40,789 - aiogram.dispatcher - WARNING - Sleep for 1.615215 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 11:37:42,477 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 11:37:42,478 - aiogram.dispatcher - WARNING - Sleep for 2.182905 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 11:38:44,720 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 11:38:44,720 - aiogram.dispatcher - WARNING - Sleep for 2.841185 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 11:39:47,637 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 11:39:47,638 - aiogram.dispatcher - WARNING - Sleep for 3.690585 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 11:41:02,306 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 11:41:02,307 - aiogram.dispatcher - WARNING - Sleep for 4.800106 seconds and try again... (tryings = 6, bot id = 8569473872)
+2026-03-15 11:42:07,173 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 11:42:07,173 - aiogram.dispatcher - WARNING - Sleep for 5.019050 seconds and try again... (tryings = 7, bot id = 8569473872)
+2026-03-15 11:43:22,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 11:43:22,306 - aiogram.dispatcher - WARNING - Sleep for 5.060186 seconds and try again... (tryings = 8, bot id = 8569473872)
+2026-03-15 11:44:27,438 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 11:44:27,439 - aiogram.dispatcher - WARNING - Sleep for 4.937556 seconds and try again... (tryings = 9, bot id = 8569473872)
+2026-03-15 11:44:37,853 - aiogram.dispatcher - INFO - Connection established (tryings = 10, bot id = 8569473872)
+2026-03-15 11:44:44,417 - utils - ERROR - API Error 402: {"error":"Insufficient USD or Diem balance to complete request. Visit https://venice.ai/settings/api to add credits."}
+2026-03-15 11:44:44,418 - __main__ - ERROR - Error in handle_chat: name 'asyncio' is not defined
+2026-03-15 11:44:48,706 - aiogram.event - INFO - Update id=977673025 is handled. Duration 10849 ms by bot id=8569473872
+2026-03-15 11:47:05,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 11:47:05,306 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 11:48:06,455 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 11:48:06,455 - aiogram.dispatcher - WARNING - Sleep for 1.373662 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 11:49:18,306 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 11:49:18,310 - aiogram.dispatcher - WARNING - Sleep for 1.801373 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 11:50:30,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 11:50:30,305 - aiogram.dispatcher - WARNING - Sleep for 2.331524 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 11:51:43,306 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 11:51:43,306 - aiogram.dispatcher - WARNING - Sleep for 3.070745 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 11:52:57,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 11:52:57,305 - aiogram.dispatcher - WARNING - Sleep for 4.080809 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 11:54:01,480 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 11:54:01,482 - aiogram.dispatcher - WARNING - Sleep for 5.005935 seconds and try again... (tryings = 6, bot id = 8569473872)
+2026-03-15 11:55:06,557 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 11:55:06,558 - aiogram.dispatcher - WARNING - Sleep for 4.951270 seconds and try again... (tryings = 7, bot id = 8569473872)
+2026-03-15 11:55:43,029 - aiogram.dispatcher - INFO - Connection established (tryings = 8, bot id = 8569473872)
+2026-03-15 11:56:53,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 11:56:53,307 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 11:57:54,387 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 11:57:54,387 - aiogram.dispatcher - WARNING - Sleep for 1.441329 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 11:59:06,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 11:59:06,305 - aiogram.dispatcher - WARNING - Sleep for 1.831650 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 12:00:18,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 12:00:18,304 - aiogram.dispatcher - WARNING - Sleep for 2.301974 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 12:01:20,662 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 12:01:20,663 - aiogram.dispatcher - WARNING - Sleep for 2.872089 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 12:02:23,606 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 12:02:23,607 - aiogram.dispatcher - WARNING - Sleep for 3.723346 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 12:03:38,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 12:03:38,304 - aiogram.dispatcher - WARNING - Sleep for 4.971360 seconds and try again... (tryings = 6, bot id = 8569473872)
+2026-03-15 12:04:53,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 12:04:53,305 - aiogram.dispatcher - WARNING - Sleep for 4.903648 seconds and try again... (tryings = 7, bot id = 8569473872)
+2026-03-15 12:05:58,268 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 12:05:58,269 - aiogram.dispatcher - WARNING - Sleep for 4.997726 seconds and try again... (tryings = 8, bot id = 8569473872)
+2026-03-15 12:07:13,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 12:07:13,305 - aiogram.dispatcher - WARNING - Sleep for 5.060814 seconds and try again... (tryings = 9, bot id = 8569473872)
+2026-03-15 12:08:18,423 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 12:08:18,431 - aiogram.dispatcher - WARNING - Sleep for 5.186041 seconds and try again... (tryings = 10, bot id = 8569473872)
+2026-03-15 12:09:23,690 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 12:09:23,692 - aiogram.dispatcher - WARNING - Sleep for 5.172143 seconds and try again... (tryings = 11, bot id = 8569473872)
+2026-03-15 12:10:28,964 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 12:10:28,965 - aiogram.dispatcher - WARNING - Sleep for 5.008400 seconds and try again... (tryings = 12, bot id = 8569473872)
+2026-03-15 12:11:44,313 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 12:11:44,361 - aiogram.dispatcher - WARNING - Sleep for 4.947029 seconds and try again... (tryings = 13, bot id = 8569473872)
+2026-03-15 12:13:00,306 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 12:13:00,311 - aiogram.dispatcher - WARNING - Sleep for 4.970135 seconds and try again... (tryings = 14, bot id = 8569473872)
+2026-03-15 12:14:15,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 12:14:15,307 - aiogram.dispatcher - WARNING - Sleep for 5.058905 seconds and try again... (tryings = 15, bot id = 8569473872)
+2026-03-15 12:15:20,427 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 12:15:20,430 - aiogram.dispatcher - WARNING - Sleep for 5.077428 seconds and try again... (tryings = 16, bot id = 8569473872)
+2026-03-15 12:16:25,641 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 12:16:25,662 - aiogram.dispatcher - WARNING - Sleep for 4.949867 seconds and try again... (tryings = 17, bot id = 8569473872)
+2026-03-15 12:16:49,828 - aiogram.dispatcher - INFO - Connection established (tryings = 18, bot id = 8569473872)
+2026-03-15 12:19:23,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 12:19:23,306 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 12:20:35,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 12:20:35,304 - aiogram.dispatcher - WARNING - Sleep for 1.372001 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 12:21:36,731 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 12:21:36,738 - aiogram.dispatcher - WARNING - Sleep for 1.830216 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 12:22:38,741 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 12:22:38,741 - aiogram.dispatcher - WARNING - Sleep for 2.408980 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 12:23:51,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 12:23:51,306 - aiogram.dispatcher - WARNING - Sleep for 3.196023 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 12:25:05,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 12:25:05,305 - aiogram.dispatcher - WARNING - Sleep for 4.014810 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 12:26:20,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 12:26:20,305 - aiogram.dispatcher - WARNING - Sleep for 5.013413 seconds and try again... (tryings = 6, bot id = 8569473872)
+2026-03-15 12:27:36,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 12:27:36,305 - aiogram.dispatcher - WARNING - Sleep for 5.238819 seconds and try again... (tryings = 7, bot id = 8569473872)
+2026-03-15 12:28:52,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 12:28:52,305 - aiogram.dispatcher - WARNING - Sleep for 4.986651 seconds and try again... (tryings = 8, bot id = 8569473872)
+2026-03-15 12:30:07,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 12:30:07,306 - aiogram.dispatcher - WARNING - Sleep for 4.974082 seconds and try again... (tryings = 9, bot id = 8569473872)
+2026-03-15 12:31:12,341 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 12:31:12,344 - aiogram.dispatcher - WARNING - Sleep for 5.047062 seconds and try again... (tryings = 10, bot id = 8569473872)
+2026-03-15 12:32:17,453 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 12:32:17,455 - aiogram.dispatcher - WARNING - Sleep for 5.016539 seconds and try again... (tryings = 11, bot id = 8569473872)
+2026-03-15 12:33:22,539 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 12:33:22,649 - aiogram.dispatcher - WARNING - Sleep for 4.916689 seconds and try again... (tryings = 12, bot id = 8569473872)
+2026-03-15 12:34:38,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 12:34:38,306 - aiogram.dispatcher - WARNING - Sleep for 5.083724 seconds and try again... (tryings = 13, bot id = 8569473872)
+2026-03-15 12:35:43,502 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 12:35:43,503 - aiogram.dispatcher - WARNING - Sleep for 4.875354 seconds and try again... (tryings = 14, bot id = 8569473872)
+2026-03-15 12:36:48,454 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 12:36:48,457 - aiogram.dispatcher - WARNING - Sleep for 4.971071 seconds and try again... (tryings = 15, bot id = 8569473872)
+2026-03-15 12:37:53,492 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 12:37:53,493 - aiogram.dispatcher - WARNING - Sleep for 5.048784 seconds and try again... (tryings = 16, bot id = 8569473872)
+2026-03-15 12:39:01,991 - aiogram.dispatcher - INFO - Connection established (tryings = 17, bot id = 8569473872)
+2026-03-15 13:00:58,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:00:58,306 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 13:02:10,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:02:10,309 - aiogram.dispatcher - WARNING - Sleep for 1.294213 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 13:03:22,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:03:22,305 - aiogram.dispatcher - WARNING - Sleep for 1.632490 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 13:04:23,997 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 13:04:23,997 - aiogram.dispatcher - WARNING - Sleep for 2.131310 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 13:05:26,200 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 13:05:26,201 - aiogram.dispatcher - WARNING - Sleep for 2.849170 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 13:06:39,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:06:39,305 - aiogram.dispatcher - WARNING - Sleep for 3.706366 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 13:07:43,151 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 13:07:43,152 - aiogram.dispatcher - WARNING - Sleep for 4.800487 seconds and try again... (tryings = 6, bot id = 8569473872)
+2026-03-15 13:08:58,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:08:58,305 - aiogram.dispatcher - WARNING - Sleep for 4.861407 seconds and try again... (tryings = 7, bot id = 8569473872)
+2026-03-15 13:10:08,894 - aiogram.dispatcher - INFO - Connection established (tryings = 8, bot id = 8569473872)
+2026-03-15 13:12:03,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:12:03,306 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 13:13:15,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:13:15,305 - aiogram.dispatcher - WARNING - Sleep for 1.423298 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 13:14:16,870 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 13:14:16,872 - aiogram.dispatcher - WARNING - Sleep for 2.034438 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 13:15:29,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:15:29,305 - aiogram.dispatcher - WARNING - Sleep for 2.602705 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 13:16:42,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:16:42,307 - aiogram.dispatcher - WARNING - Sleep for 3.428018 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 13:17:45,793 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 13:17:45,794 - aiogram.dispatcher - WARNING - Sleep for 4.540053 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 13:19:01,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:19:01,305 - aiogram.dispatcher - WARNING - Sleep for 5.016914 seconds and try again... (tryings = 6, bot id = 8569473872)
+2026-03-15 13:20:17,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:20:17,305 - aiogram.dispatcher - WARNING - Sleep for 4.980192 seconds and try again... (tryings = 7, bot id = 8569473872)
+2026-03-15 13:21:02,670 - aiogram.dispatcher - INFO - Connection established (tryings = 8, bot id = 8569473872)
+2026-03-15 13:23:37,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:23:37,306 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 13:24:49,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:24:49,305 - aiogram.dispatcher - WARNING - Sleep for 1.238366 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 13:25:50,599 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 13:25:50,600 - aiogram.dispatcher - WARNING - Sleep for 1.706691 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 13:26:52,385 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 13:26:52,386 - aiogram.dispatcher - WARNING - Sleep for 2.206453 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 13:28:05,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:28:05,307 - aiogram.dispatcher - WARNING - Sleep for 2.798002 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 13:29:18,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:29:18,307 - aiogram.dispatcher - WARNING - Sleep for 3.687461 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 13:30:32,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:30:32,305 - aiogram.dispatcher - WARNING - Sleep for 4.793732 seconds and try again... (tryings = 6, bot id = 8569473872)
+2026-03-15 13:31:47,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:31:47,306 - aiogram.dispatcher - WARNING - Sleep for 5.014589 seconds and try again... (tryings = 7, bot id = 8569473872)
+2026-03-15 13:32:52,403 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 13:32:52,404 - aiogram.dispatcher - WARNING - Sleep for 5.018493 seconds and try again... (tryings = 8, bot id = 8569473872)
+2026-03-15 13:33:57,546 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 13:33:57,546 - aiogram.dispatcher - WARNING - Sleep for 4.945490 seconds and try again... (tryings = 9, bot id = 8569473872)
+2026-03-15 13:35:13,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:35:13,306 - aiogram.dispatcher - WARNING - Sleep for 4.765718 seconds and try again... (tryings = 10, bot id = 8569473872)
+2026-03-15 13:36:28,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:36:28,305 - aiogram.dispatcher - WARNING - Sleep for 4.894177 seconds and try again... (tryings = 11, bot id = 8569473872)
+2026-03-15 13:37:33,258 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 13:37:33,260 - aiogram.dispatcher - WARNING - Sleep for 5.061838 seconds and try again... (tryings = 12, bot id = 8569473872)
+2026-03-15 13:38:49,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:38:49,306 - aiogram.dispatcher - WARNING - Sleep for 5.061407 seconds and try again... (tryings = 13, bot id = 8569473872)
+2026-03-15 13:39:54,426 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 13:39:54,427 - aiogram.dispatcher - WARNING - Sleep for 5.001470 seconds and try again... (tryings = 14, bot id = 8569473872)
+2026-03-15 13:40:59,496 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 13:40:59,497 - aiogram.dispatcher - WARNING - Sleep for 4.962529 seconds and try again... (tryings = 15, bot id = 8569473872)
+2026-03-15 13:42:04,628 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 13:42:04,629 - aiogram.dispatcher - WARNING - Sleep for 5.057650 seconds and try again... (tryings = 16, bot id = 8569473872)
+2026-03-15 13:43:09,944 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 13:43:09,944 - aiogram.dispatcher - WARNING - Sleep for 5.011631 seconds and try again... (tryings = 17, bot id = 8569473872)
+2026-03-15 13:44:25,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:44:25,305 - aiogram.dispatcher - WARNING - Sleep for 5.011791 seconds and try again... (tryings = 18, bot id = 8569473872)
+2026-03-15 13:45:30,372 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 13:45:30,374 - aiogram.dispatcher - WARNING - Sleep for 5.116535 seconds and try again... (tryings = 19, bot id = 8569473872)
+2026-03-15 13:46:46,316 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:46:46,316 - aiogram.dispatcher - WARNING - Sleep for 4.978622 seconds and try again... (tryings = 20, bot id = 8569473872)
+2026-03-15 13:47:51,362 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 13:47:51,362 - aiogram.dispatcher - WARNING - Sleep for 4.993192 seconds and try again... (tryings = 21, bot id = 8569473872)
+2026-03-15 13:48:58,176 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 13:48:58,177 - aiogram.dispatcher - WARNING - Sleep for 5.039859 seconds and try again... (tryings = 22, bot id = 8569473872)
+2026-03-15 13:50:03,287 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 13:50:03,288 - aiogram.dispatcher - WARNING - Sleep for 4.986004 seconds and try again... (tryings = 23, bot id = 8569473872)
+2026-03-15 13:51:08,345 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 13:51:08,346 - aiogram.dispatcher - WARNING - Sleep for 5.023915 seconds and try again... (tryings = 24, bot id = 8569473872)
+2026-03-15 13:52:13,448 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 13:52:13,449 - aiogram.dispatcher - WARNING - Sleep for 4.883950 seconds and try again... (tryings = 25, bot id = 8569473872)
+2026-03-15 13:53:29,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:53:29,305 - aiogram.dispatcher - WARNING - Sleep for 4.959992 seconds and try again... (tryings = 26, bot id = 8569473872)
+2026-03-15 13:54:44,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:54:44,305 - aiogram.dispatcher - WARNING - Sleep for 4.920761 seconds and try again... (tryings = 27, bot id = 8569473872)
+2026-03-15 13:55:49,288 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 13:55:49,289 - aiogram.dispatcher - WARNING - Sleep for 4.859429 seconds and try again... (tryings = 28, bot id = 8569473872)
+2026-03-15 13:56:15,010 - aiogram.dispatcher - INFO - Connection established (tryings = 29, bot id = 8569473872)
+2026-03-15 13:59:09,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 13:59:09,306 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 14:00:10,508 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:00:10,508 - aiogram.dispatcher - WARNING - Sleep for 1.186153 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 14:01:22,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 14:01:22,305 - aiogram.dispatcher - WARNING - Sleep for 1.559983 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 14:02:34,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 14:02:34,306 - aiogram.dispatcher - WARNING - Sleep for 2.069274 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 14:03:36,436 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:03:36,437 - aiogram.dispatcher - WARNING - Sleep for 2.584490 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 14:04:39,080 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:04:39,080 - aiogram.dispatcher - WARNING - Sleep for 3.343106 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 14:05:42,479 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:05:42,480 - aiogram.dispatcher - WARNING - Sleep for 4.210374 seconds and try again... (tryings = 6, bot id = 8569473872)
+2026-03-15 14:06:57,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 14:06:57,306 - aiogram.dispatcher - WARNING - Sleep for 4.806299 seconds and try again... (tryings = 7, bot id = 8569473872)
+2026-03-15 14:08:02,169 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:08:02,171 - aiogram.dispatcher - WARNING - Sleep for 4.885656 seconds and try again... (tryings = 8, bot id = 8569473872)
+2026-03-15 14:09:07,112 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:09:07,113 - aiogram.dispatcher - WARNING - Sleep for 5.053198 seconds and try again... (tryings = 9, bot id = 8569473872)
+2026-03-15 14:09:31,434 - aiogram.dispatcher - INFO - Connection established (tryings = 10, bot id = 8569473872)
+2026-03-15 14:12:05,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 14:12:05,306 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 14:13:06,367 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:13:06,388 - aiogram.dispatcher - WARNING - Sleep for 1.394872 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 14:14:07,840 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:14:07,840 - aiogram.dispatcher - WARNING - Sleep for 1.813175 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 14:15:20,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 14:15:20,305 - aiogram.dispatcher - WARNING - Sleep for 2.293258 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 14:16:33,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 14:16:33,304 - aiogram.dispatcher - WARNING - Sleep for 2.995977 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 14:17:47,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 14:17:47,306 - aiogram.dispatcher - WARNING - Sleep for 4.019389 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 14:18:51,396 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:18:51,403 - aiogram.dispatcher - WARNING - Sleep for 4.890205 seconds and try again... (tryings = 6, bot id = 8569473872)
+2026-03-15 14:19:56,355 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:19:56,356 - aiogram.dispatcher - WARNING - Sleep for 4.972075 seconds and try again... (tryings = 7, bot id = 8569473872)
+2026-03-15 14:21:12,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 14:21:12,305 - aiogram.dispatcher - WARNING - Sleep for 5.050940 seconds and try again... (tryings = 8, bot id = 8569473872)
+2026-03-15 14:22:28,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 14:22:28,305 - aiogram.dispatcher - WARNING - Sleep for 4.782648 seconds and try again... (tryings = 9, bot id = 8569473872)
+2026-03-15 14:23:33,146 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:23:33,147 - aiogram.dispatcher - WARNING - Sleep for 4.762861 seconds and try again... (tryings = 10, bot id = 8569473872)
+2026-03-15 14:24:37,974 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:24:37,975 - aiogram.dispatcher - WARNING - Sleep for 4.908253 seconds and try again... (tryings = 11, bot id = 8569473872)
+2026-03-15 14:25:53,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 14:25:53,305 - aiogram.dispatcher - WARNING - Sleep for 4.958318 seconds and try again... (tryings = 12, bot id = 8569473872)
+2026-03-15 14:26:58,325 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:26:58,326 - aiogram.dispatcher - WARNING - Sleep for 5.232858 seconds and try again... (tryings = 13, bot id = 8569473872)
+2026-03-15 14:28:14,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 14:28:14,305 - aiogram.dispatcher - WARNING - Sleep for 5.073326 seconds and try again... (tryings = 14, bot id = 8569473872)
+2026-03-15 14:29:30,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 14:29:30,306 - aiogram.dispatcher - WARNING - Sleep for 4.851784 seconds and try again... (tryings = 15, bot id = 8569473872)
+2026-03-15 14:30:35,319 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:30:35,339 - aiogram.dispatcher - WARNING - Sleep for 4.943360 seconds and try again... (tryings = 16, bot id = 8569473872)
+2026-03-15 14:31:40,339 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:31:40,340 - aiogram.dispatcher - WARNING - Sleep for 5.060302 seconds and try again... (tryings = 17, bot id = 8569473872)
+2026-03-15 14:32:45,502 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:32:45,503 - aiogram.dispatcher - WARNING - Sleep for 5.137655 seconds and try again... (tryings = 18, bot id = 8569473872)
+2026-03-15 14:33:50,695 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:33:50,695 - aiogram.dispatcher - WARNING - Sleep for 4.962620 seconds and try again... (tryings = 19, bot id = 8569473872)
+2026-03-15 14:34:55,714 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:34:55,715 - aiogram.dispatcher - WARNING - Sleep for 4.970510 seconds and try again... (tryings = 20, bot id = 8569473872)
+2026-03-15 14:36:11,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 14:36:11,305 - aiogram.dispatcher - WARNING - Sleep for 4.957841 seconds and try again... (tryings = 21, bot id = 8569473872)
+2026-03-15 14:37:16,322 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:37:16,323 - aiogram.dispatcher - WARNING - Sleep for 5.110793 seconds and try again... (tryings = 22, bot id = 8569473872)
+2026-03-15 14:38:32,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 14:38:32,305 - aiogram.dispatcher - WARNING - Sleep for 4.909536 seconds and try again... (tryings = 23, bot id = 8569473872)
+2026-03-15 14:39:37,274 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:39:37,275 - aiogram.dispatcher - WARNING - Sleep for 5.011533 seconds and try again... (tryings = 24, bot id = 8569473872)
+2026-03-15 14:40:52,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 14:40:52,306 - aiogram.dispatcher - WARNING - Sleep for 5.000161 seconds and try again... (tryings = 25, bot id = 8569473872)
+2026-03-15 14:42:08,306 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 14:42:08,306 - aiogram.dispatcher - WARNING - Sleep for 4.855746 seconds and try again... (tryings = 26, bot id = 8569473872)
+2026-03-15 14:43:13,219 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:43:13,322 - aiogram.dispatcher - WARNING - Sleep for 4.942258 seconds and try again... (tryings = 27, bot id = 8569473872)
+2026-03-15 14:44:18,363 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:44:18,364 - aiogram.dispatcher - WARNING - Sleep for 5.010600 seconds and try again... (tryings = 28, bot id = 8569473872)
+2026-03-15 14:45:34,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 14:45:34,304 - aiogram.dispatcher - WARNING - Sleep for 4.882304 seconds and try again... (tryings = 29, bot id = 8569473872)
+2026-03-15 14:46:49,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 14:46:49,305 - aiogram.dispatcher - WARNING - Sleep for 5.091697 seconds and try again... (tryings = 30, bot id = 8569473872)
+2026-03-15 14:47:54,457 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:47:54,458 - aiogram.dispatcher - WARNING - Sleep for 4.998540 seconds and try again... (tryings = 31, bot id = 8569473872)
+2026-03-15 14:48:59,518 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:48:59,519 - aiogram.dispatcher - WARNING - Sleep for 5.014835 seconds and try again... (tryings = 32, bot id = 8569473872)
+2026-03-15 14:50:04,598 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:50:04,598 - aiogram.dispatcher - WARNING - Sleep for 5.074552 seconds and try again... (tryings = 33, bot id = 8569473872)
+2026-03-15 14:51:09,819 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:51:09,820 - aiogram.dispatcher - WARNING - Sleep for 4.991049 seconds and try again... (tryings = 34, bot id = 8569473872)
+2026-03-15 14:52:14,865 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:52:14,867 - aiogram.dispatcher - WARNING - Sleep for 4.964750 seconds and try again... (tryings = 35, bot id = 8569473872)
+2026-03-15 14:53:19,949 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:53:19,966 - aiogram.dispatcher - WARNING - Sleep for 5.118281 seconds and try again... (tryings = 36, bot id = 8569473872)
+2026-03-15 14:54:25,144 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:54:25,144 - aiogram.dispatcher - WARNING - Sleep for 5.000152 seconds and try again... (tryings = 37, bot id = 8569473872)
+2026-03-15 14:55:30,216 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:55:30,216 - aiogram.dispatcher - WARNING - Sleep for 5.055092 seconds and try again... (tryings = 38, bot id = 8569473872)
+2026-03-15 14:56:45,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 14:56:45,305 - aiogram.dispatcher - WARNING - Sleep for 5.024103 seconds and try again... (tryings = 39, bot id = 8569473872)
+2026-03-15 14:57:50,386 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 14:57:50,387 - aiogram.dispatcher - WARNING - Sleep for 5.034167 seconds and try again... (tryings = 40, bot id = 8569473872)
+2026-03-15 14:59:06,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 14:59:06,306 - aiogram.dispatcher - WARNING - Sleep for 5.005259 seconds and try again... (tryings = 41, bot id = 8569473872)
+2026-03-15 15:00:11,369 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 15:00:11,370 - aiogram.dispatcher - WARNING - Sleep for 4.962110 seconds and try again... (tryings = 42, bot id = 8569473872)
+2026-03-15 15:01:16,421 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 15:01:16,421 - aiogram.dispatcher - WARNING - Sleep for 5.197943 seconds and try again... (tryings = 43, bot id = 8569473872)
+2026-03-15 15:02:32,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:02:32,305 - aiogram.dispatcher - WARNING - Sleep for 4.795931 seconds and try again... (tryings = 44, bot id = 8569473872)
+2026-03-15 15:03:47,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:03:47,307 - aiogram.dispatcher - WARNING - Sleep for 5.037722 seconds and try again... (tryings = 45, bot id = 8569473872)
+2026-03-15 15:04:52,456 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 15:04:52,457 - aiogram.dispatcher - WARNING - Sleep for 5.063169 seconds and try again... (tryings = 46, bot id = 8569473872)
+2026-03-15 15:06:08,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:06:08,306 - aiogram.dispatcher - WARNING - Sleep for 4.867613 seconds and try again... (tryings = 47, bot id = 8569473872)
+2026-03-15 15:07:23,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:07:23,305 - aiogram.dispatcher - WARNING - Sleep for 4.997938 seconds and try again... (tryings = 48, bot id = 8569473872)
+2026-03-15 15:08:39,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:08:39,306 - aiogram.dispatcher - WARNING - Sleep for 4.975455 seconds and try again... (tryings = 49, bot id = 8569473872)
+2026-03-15 15:09:44,348 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 15:09:44,349 - aiogram.dispatcher - WARNING - Sleep for 4.973501 seconds and try again... (tryings = 50, bot id = 8569473872)
+2026-03-15 15:11:00,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:11:00,305 - aiogram.dispatcher - WARNING - Sleep for 5.054132 seconds and try again... (tryings = 51, bot id = 8569473872)
+2026-03-15 15:12:16,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:12:16,306 - aiogram.dispatcher - WARNING - Sleep for 5.076845 seconds and try again... (tryings = 52, bot id = 8569473872)
+2026-03-15 15:13:32,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:13:32,305 - aiogram.dispatcher - WARNING - Sleep for 4.903105 seconds and try again... (tryings = 53, bot id = 8569473872)
+2026-03-15 15:14:47,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:14:47,305 - aiogram.dispatcher - WARNING - Sleep for 5.026401 seconds and try again... (tryings = 54, bot id = 8569473872)
+2026-03-15 15:16:03,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:16:03,306 - aiogram.dispatcher - WARNING - Sleep for 4.934435 seconds and try again... (tryings = 55, bot id = 8569473872)
+2026-03-15 15:17:08,300 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 15:17:08,300 - aiogram.dispatcher - WARNING - Sleep for 4.916908 seconds and try again... (tryings = 56, bot id = 8569473872)
+2026-03-15 15:18:23,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:18:23,305 - aiogram.dispatcher - WARNING - Sleep for 5.121247 seconds and try again... (tryings = 57, bot id = 8569473872)
+2026-03-15 15:19:28,485 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 15:19:28,486 - aiogram.dispatcher - WARNING - Sleep for 4.889362 seconds and try again... (tryings = 58, bot id = 8569473872)
+2026-03-15 15:20:44,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:20:44,305 - aiogram.dispatcher - WARNING - Sleep for 4.946278 seconds and try again... (tryings = 59, bot id = 8569473872)
+2026-03-15 15:21:10,293 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 121] Превышен таймаут семафора, [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 15:21:10,340 - aiogram.dispatcher - WARNING - Sleep for 4.998763 seconds and try again... (tryings = 60, bot id = 8569473872)
+2026-03-15 15:22:26,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:22:26,305 - aiogram.dispatcher - WARNING - Sleep for 4.991562 seconds and try again... (tryings = 61, bot id = 8569473872)
+2026-03-15 15:23:41,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:23:41,304 - aiogram.dispatcher - WARNING - Sleep for 4.818413 seconds and try again... (tryings = 62, bot id = 8569473872)
+2026-03-15 15:24:56,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:24:56,305 - aiogram.dispatcher - WARNING - Sleep for 4.873286 seconds and try again... (tryings = 63, bot id = 8569473872)
+2026-03-15 15:26:11,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:26:11,305 - aiogram.dispatcher - WARNING - Sleep for 5.086425 seconds and try again... (tryings = 64, bot id = 8569473872)
+2026-03-15 15:27:16,538 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 15:27:16,539 - aiogram.dispatcher - WARNING - Sleep for 4.882572 seconds and try again... (tryings = 65, bot id = 8569473872)
+2026-03-15 15:28:21,480 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 15:28:21,578 - aiogram.dispatcher - WARNING - Sleep for 5.034476 seconds and try again... (tryings = 66, bot id = 8569473872)
+2026-03-15 15:29:26,668 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 15:29:26,668 - aiogram.dispatcher - WARNING - Sleep for 5.009141 seconds and try again... (tryings = 67, bot id = 8569473872)
+2026-03-15 15:30:31,729 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 15:30:31,730 - aiogram.dispatcher - WARNING - Sleep for 4.934977 seconds and try again... (tryings = 68, bot id = 8569473872)
+2026-03-15 15:31:47,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:31:47,306 - aiogram.dispatcher - WARNING - Sleep for 4.983520 seconds and try again... (tryings = 69, bot id = 8569473872)
+2026-03-15 15:32:52,371 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 15:32:52,372 - aiogram.dispatcher - WARNING - Sleep for 4.894811 seconds and try again... (tryings = 70, bot id = 8569473872)
+2026-03-15 15:33:57,328 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 15:33:57,328 - aiogram.dispatcher - WARNING - Sleep for 4.920135 seconds and try again... (tryings = 71, bot id = 8569473872)
+2026-03-15 15:35:02,386 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 15:35:02,387 - aiogram.dispatcher - WARNING - Sleep for 4.867753 seconds and try again... (tryings = 72, bot id = 8569473872)
+2026-03-15 15:36:07,311 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 15:36:07,312 - aiogram.dispatcher - WARNING - Sleep for 5.023248 seconds and try again... (tryings = 73, bot id = 8569473872)
+2026-03-15 15:37:12,435 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 15:37:12,435 - aiogram.dispatcher - WARNING - Sleep for 4.900877 seconds and try again... (tryings = 74, bot id = 8569473872)
+2026-03-15 15:38:28,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:38:28,305 - aiogram.dispatcher - WARNING - Sleep for 5.044015 seconds and try again... (tryings = 75, bot id = 8569473872)
+2026-03-15 15:39:44,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:39:44,307 - aiogram.dispatcher - WARNING - Sleep for 4.910827 seconds and try again... (tryings = 76, bot id = 8569473872)
+2026-03-15 15:40:49,276 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 15:40:49,277 - aiogram.dispatcher - WARNING - Sleep for 4.912164 seconds and try again... (tryings = 77, bot id = 8569473872)
+2026-03-15 15:42:04,306 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:42:04,318 - aiogram.dispatcher - WARNING - Sleep for 4.888578 seconds and try again... (tryings = 78, bot id = 8569473872)
+2026-03-15 15:43:09,270 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 15:43:10,635 - aiogram.dispatcher - WARNING - Sleep for 5.051572 seconds and try again... (tryings = 79, bot id = 8569473872)
+2026-03-15 15:44:26,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:44:26,305 - aiogram.dispatcher - WARNING - Sleep for 4.868128 seconds and try again... (tryings = 80, bot id = 8569473872)
+2026-03-15 15:44:45,367 - aiogram.dispatcher - INFO - Connection established (tryings = 81, bot id = 8569473872)
+2026-03-15 15:47:48,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:47:48,305 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 15:49:00,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:49:00,305 - aiogram.dispatcher - WARNING - Sleep for 1.250209 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 15:50:01,616 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 15:50:01,616 - aiogram.dispatcher - WARNING - Sleep for 1.695961 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 15:51:14,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:51:14,306 - aiogram.dispatcher - WARNING - Sleep for 2.219560 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 15:52:16,586 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 15:52:16,587 - aiogram.dispatcher - WARNING - Sleep for 2.755807 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 15:53:30,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:53:30,305 - aiogram.dispatcher - WARNING - Sleep for 3.680855 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 15:53:52,906 - aiogram.dispatcher - INFO - Connection established (tryings = 6, bot id = 8569473872)
+2026-03-15 15:57:29,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:57:29,307 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 15:58:30,380 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 15:58:30,381 - aiogram.dispatcher - WARNING - Sleep for 1.333253 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 15:59:42,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 15:59:42,305 - aiogram.dispatcher - WARNING - Sleep for 1.735657 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 16:00:44,097 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:00:44,098 - aiogram.dispatcher - WARNING - Sleep for 2.156262 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 16:01:46,320 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:01:46,321 - aiogram.dispatcher - WARNING - Sleep for 2.757358 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 16:02:59,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 16:02:59,305 - aiogram.dispatcher - WARNING - Sleep for 3.632316 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 16:04:13,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 16:04:13,307 - aiogram.dispatcher - WARNING - Sleep for 4.742132 seconds and try again... (tryings = 6, bot id = 8569473872)
+2026-03-15 16:05:18,135 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:05:18,136 - aiogram.dispatcher - WARNING - Sleep for 4.789611 seconds and try again... (tryings = 7, bot id = 8569473872)
+2026-03-15 16:06:23,029 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:06:23,029 - aiogram.dispatcher - WARNING - Sleep for 5.117855 seconds and try again... (tryings = 8, bot id = 8569473872)
+2026-03-15 16:07:38,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 16:07:38,306 - aiogram.dispatcher - WARNING - Sleep for 5.054555 seconds and try again... (tryings = 9, bot id = 8569473872)
+2026-03-15 16:08:43,423 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:08:43,424 - aiogram.dispatcher - WARNING - Sleep for 4.966439 seconds and try again... (tryings = 10, bot id = 8569473872)
+2026-03-15 16:09:48,488 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:09:48,488 - aiogram.dispatcher - WARNING - Sleep for 5.077907 seconds and try again... (tryings = 11, bot id = 8569473872)
+2026-03-15 16:11:04,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 16:11:04,305 - aiogram.dispatcher - WARNING - Sleep for 5.123702 seconds and try again... (tryings = 12, bot id = 8569473872)
+2026-03-15 16:12:09,489 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:12:09,490 - aiogram.dispatcher - WARNING - Sleep for 5.054172 seconds and try again... (tryings = 13, bot id = 8569473872)
+2026-03-15 16:13:14,653 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:13:14,653 - aiogram.dispatcher - WARNING - Sleep for 5.081106 seconds and try again... (tryings = 14, bot id = 8569473872)
+2026-03-15 16:14:19,809 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:14:19,810 - aiogram.dispatcher - WARNING - Sleep for 5.023737 seconds and try again... (tryings = 15, bot id = 8569473872)
+2026-03-15 16:15:35,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 16:15:35,305 - aiogram.dispatcher - WARNING - Sleep for 5.013048 seconds and try again... (tryings = 16, bot id = 8569473872)
+2026-03-15 16:16:51,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 16:16:51,305 - aiogram.dispatcher - WARNING - Sleep for 4.956040 seconds and try again... (tryings = 17, bot id = 8569473872)
+2026-03-15 16:17:56,329 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:17:56,330 - aiogram.dispatcher - WARNING - Sleep for 4.982548 seconds and try again... (tryings = 18, bot id = 8569473872)
+2026-03-15 16:19:01,392 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:19:01,393 - aiogram.dispatcher - WARNING - Sleep for 5.224395 seconds and try again... (tryings = 19, bot id = 8569473872)
+2026-03-15 16:20:06,691 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:20:06,691 - aiogram.dispatcher - WARNING - Sleep for 4.888249 seconds and try again... (tryings = 20, bot id = 8569473872)
+2026-03-15 16:21:22,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 16:21:22,310 - aiogram.dispatcher - WARNING - Sleep for 4.798868 seconds and try again... (tryings = 21, bot id = 8569473872)
+2026-03-15 16:22:27,214 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:22:27,215 - aiogram.dispatcher - WARNING - Sleep for 5.035164 seconds and try again... (tryings = 22, bot id = 8569473872)
+2026-03-15 16:23:32,303 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:23:32,304 - aiogram.dispatcher - WARNING - Sleep for 5.032082 seconds and try again... (tryings = 23, bot id = 8569473872)
+2026-03-15 16:24:48,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 16:24:48,305 - aiogram.dispatcher - WARNING - Sleep for 5.060410 seconds and try again... (tryings = 24, bot id = 8569473872)
+2026-03-15 16:26:04,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 16:26:04,305 - aiogram.dispatcher - WARNING - Sleep for 4.974841 seconds and try again... (tryings = 25, bot id = 8569473872)
+2026-03-15 16:27:19,308 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 16:27:19,311 - aiogram.dispatcher - WARNING - Sleep for 5.059512 seconds and try again... (tryings = 26, bot id = 8569473872)
+2026-03-15 16:28:35,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 16:28:35,306 - aiogram.dispatcher - WARNING - Sleep for 5.072953 seconds and try again... (tryings = 27, bot id = 8569473872)
+2026-03-15 16:29:40,521 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:29:40,522 - aiogram.dispatcher - WARNING - Sleep for 4.977788 seconds and try again... (tryings = 28, bot id = 8569473872)
+2026-03-15 16:30:45,556 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:30:45,557 - aiogram.dispatcher - WARNING - Sleep for 5.149529 seconds and try again... (tryings = 29, bot id = 8569473872)
+2026-03-15 16:31:09,383 - aiogram.dispatcher - INFO - Connection established (tryings = 30, bot id = 8569473872)
+2026-03-15 16:34:42,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 16:34:42,305 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 16:35:54,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 16:35:54,305 - aiogram.dispatcher - WARNING - Sleep for 1.375273 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 16:36:55,792 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:36:55,795 - aiogram.dispatcher - WARNING - Sleep for 1.709578 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 16:38:08,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 16:38:08,305 - aiogram.dispatcher - WARNING - Sleep for 1.986570 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 16:38:37,359 - aiogram.dispatcher - INFO - Connection established (tryings = 4, bot id = 8569473872)
+2026-03-15 16:43:04,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 16:43:04,306 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 16:44:05,427 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:44:05,428 - aiogram.dispatcher - WARNING - Sleep for 1.303016 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 16:45:17,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 16:45:17,306 - aiogram.dispatcher - WARNING - Sleep for 1.712727 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 16:46:19,083 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:46:19,177 - aiogram.dispatcher - WARNING - Sleep for 2.401179 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 16:47:21,733 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:47:21,734 - aiogram.dispatcher - WARNING - Sleep for 3.029915 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 16:48:24,825 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:48:24,827 - aiogram.dispatcher - WARNING - Sleep for 3.968878 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 16:49:28,854 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:49:28,854 - aiogram.dispatcher - WARNING - Sleep for 4.942737 seconds and try again... (tryings = 6, bot id = 8569473872)
+2026-03-15 16:50:33,875 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:50:33,877 - aiogram.dispatcher - WARNING - Sleep for 5.001884 seconds and try again... (tryings = 7, bot id = 8569473872)
+2026-03-15 16:51:38,936 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:51:38,936 - aiogram.dispatcher - WARNING - Sleep for 5.040189 seconds and try again... (tryings = 8, bot id = 8569473872)
+2026-03-15 16:52:44,063 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:52:44,064 - aiogram.dispatcher - WARNING - Sleep for 5.018711 seconds and try again... (tryings = 9, bot id = 8569473872)
+2026-03-15 16:53:10,024 - aiogram.dispatcher - INFO - Connection established (tryings = 10, bot id = 8569473872)
+2026-03-15 16:56:57,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 16:56:57,306 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 16:58:09,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 16:58:09,305 - aiogram.dispatcher - WARNING - Sleep for 1.374244 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 16:58:31,684 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 121] Превышен таймаут семафора, [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 16:58:31,685 - aiogram.dispatcher - WARNING - Sleep for 1.634659 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 16:58:50,337 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Указанное сетевое имя более недоступно]
+2026-03-15 16:58:50,349 - aiogram.dispatcher - WARNING - Sleep for 2.160663 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 16:59:54,883 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 16:59:54,884 - aiogram.dispatcher - WARNING - Sleep for 2.806866 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 17:00:57,859 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:00:57,861 - aiogram.dispatcher - WARNING - Sleep for 3.702812 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 17:02:02,051 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:02:02,051 - aiogram.dispatcher - WARNING - Sleep for 4.827019 seconds and try again... (tryings = 6, bot id = 8569473872)
+2026-03-15 17:03:17,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 17:03:17,305 - aiogram.dispatcher - WARNING - Sleep for 4.832657 seconds and try again... (tryings = 7, bot id = 8569473872)
+2026-03-15 17:04:16,044 - aiogram.dispatcher - INFO - Connection established (tryings = 8, bot id = 8569473872)
+2026-03-15 17:07:07,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 17:07:07,306 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 17:08:19,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 17:08:19,305 - aiogram.dispatcher - WARNING - Sleep for 1.463612 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 17:09:20,824 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:09:20,920 - aiogram.dispatcher - WARNING - Sleep for 1.949790 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 17:10:22,947 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:10:22,948 - aiogram.dispatcher - WARNING - Sleep for 2.453427 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 17:11:36,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 17:11:36,305 - aiogram.dispatcher - WARNING - Sleep for 3.136505 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 17:12:39,502 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:12:39,502 - aiogram.dispatcher - WARNING - Sleep for 3.933947 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 17:13:54,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 17:13:54,305 - aiogram.dispatcher - WARNING - Sleep for 5.065122 seconds and try again... (tryings = 6, bot id = 8569473872)
+2026-03-15 17:15:10,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 17:15:10,305 - aiogram.dispatcher - WARNING - Sleep for 5.042213 seconds and try again... (tryings = 7, bot id = 8569473872)
+2026-03-15 17:16:26,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 17:16:26,305 - aiogram.dispatcher - WARNING - Sleep for 5.107690 seconds and try again... (tryings = 8, bot id = 8569473872)
+2026-03-15 17:17:31,499 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:17:31,500 - aiogram.dispatcher - WARNING - Sleep for 4.807826 seconds and try again... (tryings = 9, bot id = 8569473872)
+2026-03-15 17:18:36,408 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:18:36,409 - aiogram.dispatcher - WARNING - Sleep for 4.899313 seconds and try again... (tryings = 10, bot id = 8569473872)
+2026-03-15 17:19:41,373 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:19:41,374 - aiogram.dispatcher - WARNING - Sleep for 5.013061 seconds and try again... (tryings = 11, bot id = 8569473872)
+2026-03-15 17:20:57,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 17:20:57,305 - aiogram.dispatcher - WARNING - Sleep for 4.969101 seconds and try again... (tryings = 12, bot id = 8569473872)
+2026-03-15 17:22:12,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 17:22:12,305 - aiogram.dispatcher - WARNING - Sleep for 5.051308 seconds and try again... (tryings = 13, bot id = 8569473872)
+2026-03-15 17:23:28,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 17:23:28,305 - aiogram.dispatcher - WARNING - Sleep for 5.168670 seconds and try again... (tryings = 14, bot id = 8569473872)
+2026-03-15 17:24:33,638 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:24:33,638 - aiogram.dispatcher - WARNING - Sleep for 5.002354 seconds and try again... (tryings = 15, bot id = 8569473872)
+2026-03-15 17:25:38,698 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:25:38,699 - aiogram.dispatcher - WARNING - Sleep for 5.013209 seconds and try again... (tryings = 16, bot id = 8569473872)
+2026-03-15 17:26:43,786 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:26:43,787 - aiogram.dispatcher - WARNING - Sleep for 5.144034 seconds and try again... (tryings = 17, bot id = 8569473872)
+2026-03-15 17:27:59,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 17:27:59,305 - aiogram.dispatcher - WARNING - Sleep for 5.166618 seconds and try again... (tryings = 18, bot id = 8569473872)
+2026-03-15 17:29:04,527 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:29:04,528 - aiogram.dispatcher - WARNING - Sleep for 4.865074 seconds and try again... (tryings = 19, bot id = 8569473872)
+2026-03-15 17:30:20,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 17:30:20,320 - aiogram.dispatcher - WARNING - Sleep for 4.924241 seconds and try again... (tryings = 20, bot id = 8569473872)
+2026-03-15 17:31:25,315 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:31:25,340 - aiogram.dispatcher - WARNING - Sleep for 5.119813 seconds and try again... (tryings = 21, bot id = 8569473872)
+2026-03-15 17:32:30,585 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:32:30,587 - aiogram.dispatcher - WARNING - Sleep for 4.968062 seconds and try again... (tryings = 22, bot id = 8569473872)
+2026-03-15 17:33:35,783 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:33:35,799 - aiogram.dispatcher - WARNING - Sleep for 5.150342 seconds and try again... (tryings = 23, bot id = 8569473872)
+2026-03-15 17:34:41,062 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:34:41,064 - aiogram.dispatcher - WARNING - Sleep for 4.966090 seconds and try again... (tryings = 24, bot id = 8569473872)
+2026-03-15 17:35:46,087 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:35:46,088 - aiogram.dispatcher - WARNING - Sleep for 5.086970 seconds and try again... (tryings = 25, bot id = 8569473872)
+2026-03-15 17:37:01,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 17:37:01,304 - aiogram.dispatcher - WARNING - Sleep for 5.033512 seconds and try again... (tryings = 26, bot id = 8569473872)
+2026-03-15 17:38:06,399 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:38:06,399 - aiogram.dispatcher - WARNING - Sleep for 4.871353 seconds and try again... (tryings = 27, bot id = 8569473872)
+2026-03-15 17:38:31,422 - aiogram.dispatcher - INFO - Connection established (tryings = 28, bot id = 8569473872)
+2026-03-15 17:41:14,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 17:41:14,306 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 17:42:26,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 17:42:26,305 - aiogram.dispatcher - WARNING - Sleep for 1.255051 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 17:43:27,618 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:43:27,618 - aiogram.dispatcher - WARNING - Sleep for 1.694813 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 17:44:29,407 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:44:29,410 - aiogram.dispatcher - WARNING - Sleep for 2.276890 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 17:45:42,306 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 17:45:42,308 - aiogram.dispatcher - WARNING - Sleep for 2.978504 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 17:46:45,351 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:46:45,352 - aiogram.dispatcher - WARNING - Sleep for 4.056411 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 17:47:49,627 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:47:49,628 - aiogram.dispatcher - WARNING - Sleep for 4.995173 seconds and try again... (tryings = 6, bot id = 8569473872)
+2026-03-15 17:49:05,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 17:49:05,306 - aiogram.dispatcher - WARNING - Sleep for 4.895231 seconds and try again... (tryings = 7, bot id = 8569473872)
+2026-03-15 17:50:10,277 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:50:10,279 - aiogram.dispatcher - WARNING - Sleep for 5.121932 seconds and try again... (tryings = 8, bot id = 8569473872)
+2026-03-15 17:51:15,479 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:51:15,479 - aiogram.dispatcher - WARNING - Sleep for 5.043408 seconds and try again... (tryings = 9, bot id = 8569473872)
+2026-03-15 17:52:20,588 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:52:20,588 - aiogram.dispatcher - WARNING - Sleep for 4.798901 seconds and try again... (tryings = 10, bot id = 8569473872)
+2026-03-15 17:53:36,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 17:53:36,305 - aiogram.dispatcher - WARNING - Sleep for 5.014964 seconds and try again... (tryings = 11, bot id = 8569473872)
+2026-03-15 17:54:41,379 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:54:41,380 - aiogram.dispatcher - WARNING - Sleep for 5.132802 seconds and try again... (tryings = 12, bot id = 8569473872)
+2026-03-15 17:55:57,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 17:55:57,305 - aiogram.dispatcher - WARNING - Sleep for 4.974508 seconds and try again... (tryings = 13, bot id = 8569473872)
+2026-03-15 17:57:02,339 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 17:57:02,340 - aiogram.dispatcher - WARNING - Sleep for 4.847726 seconds and try again... (tryings = 14, bot id = 8569473872)
+2026-03-15 17:57:26,190 - aiogram.dispatcher - INFO - Connection established (tryings = 15, bot id = 8569473872)
+2026-03-15 17:59:55,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 17:59:55,304 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 18:01:07,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 18:01:07,305 - aiogram.dispatcher - WARNING - Sleep for 1.111190 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 18:02:08,589 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:02:08,590 - aiogram.dispatcher - WARNING - Sleep for 1.420339 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 18:03:20,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 18:03:20,305 - aiogram.dispatcher - WARNING - Sleep for 1.941826 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 18:04:22,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:04:22,305 - aiogram.dispatcher - WARNING - Sleep for 2.250577 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 18:05:35,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 18:05:35,305 - aiogram.dispatcher - WARNING - Sleep for 3.009928 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 18:06:49,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 18:06:49,305 - aiogram.dispatcher - WARNING - Sleep for 3.722947 seconds and try again... (tryings = 6, bot id = 8569473872)
+2026-03-15 18:08:03,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 18:08:03,305 - aiogram.dispatcher - WARNING - Sleep for 4.914308 seconds and try again... (tryings = 7, bot id = 8569473872)
+2026-03-15 18:09:08,276 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:09:08,277 - aiogram.dispatcher - WARNING - Sleep for 4.994122 seconds and try again... (tryings = 8, bot id = 8569473872)
+2026-03-15 18:10:13,510 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:10:13,511 - aiogram.dispatcher - WARNING - Sleep for 5.134189 seconds and try again... (tryings = 9, bot id = 8569473872)
+2026-03-15 18:11:18,705 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:11:18,706 - aiogram.dispatcher - WARNING - Sleep for 4.924462 seconds and try again... (tryings = 10, bot id = 8569473872)
+2026-03-15 18:12:34,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 18:12:34,305 - aiogram.dispatcher - WARNING - Sleep for 5.157178 seconds and try again... (tryings = 11, bot id = 8569473872)
+2026-03-15 18:13:50,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 18:13:50,305 - aiogram.dispatcher - WARNING - Sleep for 5.019904 seconds and try again... (tryings = 12, bot id = 8569473872)
+2026-03-15 18:14:55,446 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:14:55,447 - aiogram.dispatcher - WARNING - Sleep for 4.927991 seconds and try again... (tryings = 13, bot id = 8569473872)
+2026-03-15 18:16:00,528 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:16:00,530 - aiogram.dispatcher - WARNING - Sleep for 4.864579 seconds and try again... (tryings = 14, bot id = 8569473872)
+2026-03-15 18:17:16,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 18:17:16,305 - aiogram.dispatcher - WARNING - Sleep for 4.903582 seconds and try again... (tryings = 15, bot id = 8569473872)
+2026-03-15 18:18:21,269 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:18:21,270 - aiogram.dispatcher - WARNING - Sleep for 5.077829 seconds and try again... (tryings = 16, bot id = 8569473872)
+2026-03-15 18:19:26,410 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:19:26,411 - aiogram.dispatcher - WARNING - Sleep for 4.902790 seconds and try again... (tryings = 17, bot id = 8569473872)
+2026-03-15 18:20:31,464 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:20:31,464 - aiogram.dispatcher - WARNING - Sleep for 4.883454 seconds and try again... (tryings = 18, bot id = 8569473872)
+2026-03-15 18:21:47,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 18:21:47,305 - aiogram.dispatcher - WARNING - Sleep for 4.934801 seconds and try again... (tryings = 19, bot id = 8569473872)
+2026-03-15 18:22:52,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:22:52,305 - aiogram.dispatcher - WARNING - Sleep for 4.916563 seconds and try again... (tryings = 20, bot id = 8569473872)
+2026-03-15 18:24:07,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 18:24:07,305 - aiogram.dispatcher - WARNING - Sleep for 4.913652 seconds and try again... (tryings = 21, bot id = 8569473872)
+2026-03-15 18:25:12,282 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:25:12,283 - aiogram.dispatcher - WARNING - Sleep for 4.838142 seconds and try again... (tryings = 22, bot id = 8569473872)
+2026-03-15 18:26:27,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 18:26:27,305 - aiogram.dispatcher - WARNING - Sleep for 4.902128 seconds and try again... (tryings = 23, bot id = 8569473872)
+2026-03-15 18:27:42,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 18:27:42,305 - aiogram.dispatcher - WARNING - Sleep for 4.894834 seconds and try again... (tryings = 24, bot id = 8569473872)
+2026-03-15 18:28:47,288 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:28:47,289 - aiogram.dispatcher - WARNING - Sleep for 5.087194 seconds and try again... (tryings = 25, bot id = 8569473872)
+2026-03-15 18:30:03,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 18:30:03,306 - aiogram.dispatcher - WARNING - Sleep for 5.037599 seconds and try again... (tryings = 26, bot id = 8569473872)
+2026-03-15 18:31:08,529 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:31:08,530 - aiogram.dispatcher - WARNING - Sleep for 4.995338 seconds and try again... (tryings = 27, bot id = 8569473872)
+2026-03-15 18:32:13,676 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:32:13,677 - aiogram.dispatcher - WARNING - Sleep for 5.112093 seconds and try again... (tryings = 28, bot id = 8569473872)
+2026-03-15 18:33:25,139 - aiogram.dispatcher - INFO - Connection established (tryings = 29, bot id = 8569473872)
+2026-03-15 18:37:03,136 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-15 18:37:03,152 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 18:38:05,048 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:38:05,048 - aiogram.dispatcher - WARNING - Sleep for 1.415161 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 18:39:10,877 - aiogram.dispatcher - INFO - Connection established (tryings = 2, bot id = 8569473872)
+2026-03-15 18:46:31,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 18:46:31,306 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 18:47:33,295 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:47:33,297 - aiogram.dispatcher - WARNING - Sleep for 1.242418 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 18:48:35,108 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:48:35,108 - aiogram.dispatcher - WARNING - Sleep for 1.722484 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 18:49:42,761 - aiogram.dispatcher - INFO - Connection established (tryings = 3, bot id = 8569473872)
+2026-03-15 18:52:21,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 18:52:21,304 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 18:53:22,684 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:53:22,685 - aiogram.dispatcher - WARNING - Sleep for 1.356999 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 18:54:25,105 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:54:25,106 - aiogram.dispatcher - WARNING - Sleep for 1.586487 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 18:55:27,753 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:55:27,754 - aiogram.dispatcher - WARNING - Sleep for 2.139319 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 18:56:40,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 18:56:40,305 - aiogram.dispatcher - WARNING - Sleep for 2.997148 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 18:57:43,459 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:57:43,459 - aiogram.dispatcher - WARNING - Sleep for 4.071639 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 18:58:48,204 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:58:48,204 - aiogram.dispatcher - WARNING - Sleep for 5.090727 seconds and try again... (tryings = 6, bot id = 8569473872)
+2026-03-15 18:59:53,518 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 18:59:53,519 - aiogram.dispatcher - WARNING - Sleep for 4.920421 seconds and try again... (tryings = 7, bot id = 8569473872)
+2026-03-15 19:00:58,941 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 19:00:58,942 - aiogram.dispatcher - WARNING - Sleep for 5.070398 seconds and try again... (tryings = 8, bot id = 8569473872)
+2026-03-15 19:02:04,645 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 19:02:04,645 - aiogram.dispatcher - WARNING - Sleep for 4.699010 seconds and try again... (tryings = 9, bot id = 8569473872)
+2026-03-15 19:03:10,028 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 19:03:10,030 - aiogram.dispatcher - WARNING - Sleep for 5.033524 seconds and try again... (tryings = 10, bot id = 8569473872)
+2026-03-15 19:03:48,431 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Указанное сетевое имя более недоступно]
+2026-03-15 19:03:48,555 - aiogram.dispatcher - WARNING - Sleep for 4.773367 seconds and try again... (tryings = 11, bot id = 8569473872)
+2026-03-15 19:04:54,113 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 19:04:54,114 - aiogram.dispatcher - WARNING - Sleep for 4.791450 seconds and try again... (tryings = 12, bot id = 8569473872)
+2026-03-15 19:05:36,772 - aiogram.dispatcher - INFO - Connection established (tryings = 13, bot id = 8569473872)
+2026-03-15 19:08:17,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:08:17,305 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 19:09:29,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:09:29,304 - aiogram.dispatcher - WARNING - Sleep for 1.312747 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 19:10:31,155 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 19:10:31,161 - aiogram.dispatcher - WARNING - Sleep for 1.736161 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 19:11:43,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:11:43,306 - aiogram.dispatcher - WARNING - Sleep for 2.148153 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 19:12:56,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:12:56,305 - aiogram.dispatcher - WARNING - Sleep for 2.909202 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 19:14:00,770 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 19:14:00,771 - aiogram.dispatcher - WARNING - Sleep for 3.588820 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 19:15:15,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:15:15,305 - aiogram.dispatcher - WARNING - Sleep for 4.549570 seconds and try again... (tryings = 6, bot id = 8569473872)
+2026-03-15 19:15:36,478 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Указанное сетевое имя более недоступно]
+2026-03-15 19:15:36,479 - aiogram.dispatcher - WARNING - Sleep for 5.151054 seconds and try again... (tryings = 7, bot id = 8569473872)
+2026-03-15 19:16:41,754 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 19:16:41,754 - aiogram.dispatcher - WARNING - Sleep for 4.970684 seconds and try again... (tryings = 8, bot id = 8569473872)
+2026-03-15 19:17:26,355 - aiogram.dispatcher - INFO - Connection established (tryings = 9, bot id = 8569473872)
+2026-03-15 19:19:23,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:19:23,305 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 19:20:35,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:20:35,305 - aiogram.dispatcher - WARNING - Sleep for 1.540047 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 19:21:47,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:21:47,304 - aiogram.dispatcher - WARNING - Sleep for 2.063090 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 19:22:49,924 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 19:22:49,936 - aiogram.dispatcher - WARNING - Sleep for 2.772480 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 19:23:09,002 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Указанное сетевое имя более недоступно]
+2026-03-15 19:23:09,004 - aiogram.dispatcher - WARNING - Sleep for 3.628469 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 19:24:12,869 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 19:24:12,869 - aiogram.dispatcher - WARNING - Sleep for 4.690434 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 19:25:28,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:25:28,305 - aiogram.dispatcher - WARNING - Sleep for 5.100143 seconds and try again... (tryings = 6, bot id = 8569473872)
+2026-03-15 19:26:44,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:26:44,306 - aiogram.dispatcher - WARNING - Sleep for 4.992958 seconds and try again... (tryings = 7, bot id = 8569473872)
+2026-03-15 19:27:59,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:27:59,305 - aiogram.dispatcher - WARNING - Sleep for 5.171624 seconds and try again... (tryings = 8, bot id = 8569473872)
+2026-03-15 19:29:04,551 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 19:29:04,552 - aiogram.dispatcher - WARNING - Sleep for 4.986154 seconds and try again... (tryings = 9, bot id = 8569473872)
+2026-03-15 19:30:20,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:30:20,305 - aiogram.dispatcher - WARNING - Sleep for 4.911968 seconds and try again... (tryings = 10, bot id = 8569473872)
+2026-03-15 19:31:35,306 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:31:35,308 - aiogram.dispatcher - WARNING - Sleep for 4.905146 seconds and try again... (tryings = 11, bot id = 8569473872)
+2026-03-15 19:32:50,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:32:50,306 - aiogram.dispatcher - WARNING - Sleep for 4.859038 seconds and try again... (tryings = 12, bot id = 8569473872)
+2026-03-15 19:33:55,361 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 19:33:55,361 - aiogram.dispatcher - WARNING - Sleep for 4.981120 seconds and try again... (tryings = 13, bot id = 8569473872)
+2026-03-15 19:35:00,455 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 19:35:00,456 - aiogram.dispatcher - WARNING - Sleep for 4.899260 seconds and try again... (tryings = 14, bot id = 8569473872)
+2026-03-15 19:36:16,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:36:16,306 - aiogram.dispatcher - WARNING - Sleep for 5.135558 seconds and try again... (tryings = 15, bot id = 8569473872)
+2026-03-15 19:37:32,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:37:32,305 - aiogram.dispatcher - WARNING - Sleep for 5.075311 seconds and try again... (tryings = 16, bot id = 8569473872)
+2026-03-15 19:38:37,458 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 19:38:37,459 - aiogram.dispatcher - WARNING - Sleep for 4.930708 seconds and try again... (tryings = 17, bot id = 8569473872)
+2026-03-15 19:39:42,496 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 19:39:42,496 - aiogram.dispatcher - WARNING - Sleep for 5.086057 seconds and try again... (tryings = 18, bot id = 8569473872)
+2026-03-15 19:40:58,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:40:58,306 - aiogram.dispatcher - WARNING - Sleep for 4.995335 seconds and try again... (tryings = 19, bot id = 8569473872)
+2026-03-15 19:42:03,428 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 19:42:03,428 - aiogram.dispatcher - WARNING - Sleep for 5.154766 seconds and try again... (tryings = 20, bot id = 8569473872)
+2026-03-15 19:43:19,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:43:19,306 - aiogram.dispatcher - WARNING - Sleep for 5.179749 seconds and try again... (tryings = 21, bot id = 8569473872)
+2026-03-15 19:43:44,213 - aiogram.dispatcher - INFO - Connection established (tryings = 22, bot id = 8569473872)
+2026-03-15 19:47:03,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:47:03,305 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 19:48:04,463 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 19:48:04,464 - aiogram.dispatcher - WARNING - Sleep for 1.447133 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 19:49:05,964 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 19:49:05,965 - aiogram.dispatcher - WARNING - Sleep for 1.895693 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 19:50:18,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:50:18,305 - aiogram.dispatcher - WARNING - Sleep for 2.438359 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 19:51:20,810 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 19:51:20,811 - aiogram.dispatcher - WARNING - Sleep for 3.149896 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 19:52:24,017 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 19:52:24,120 - aiogram.dispatcher - WARNING - Sleep for 4.324617 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 19:53:39,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:53:39,305 - aiogram.dispatcher - WARNING - Sleep for 5.039433 seconds and try again... (tryings = 6, bot id = 8569473872)
+2026-03-15 19:54:44,420 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 19:54:44,421 - aiogram.dispatcher - WARNING - Sleep for 4.970653 seconds and try again... (tryings = 7, bot id = 8569473872)
+2026-03-15 19:56:00,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:56:00,305 - aiogram.dispatcher - WARNING - Sleep for 5.230106 seconds and try again... (tryings = 8, bot id = 8569473872)
+2026-03-15 19:57:16,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:57:16,305 - aiogram.dispatcher - WARNING - Sleep for 5.017905 seconds and try again... (tryings = 9, bot id = 8569473872)
+2026-03-15 19:58:32,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:58:32,305 - aiogram.dispatcher - WARNING - Sleep for 4.983931 seconds and try again... (tryings = 10, bot id = 8569473872)
+2026-03-15 19:59:47,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 19:59:47,305 - aiogram.dispatcher - WARNING - Sleep for 5.048550 seconds and try again... (tryings = 11, bot id = 8569473872)
+2026-03-15 20:00:52,422 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 20:00:52,423 - aiogram.dispatcher - WARNING - Sleep for 4.951164 seconds and try again... (tryings = 12, bot id = 8569473872)
+2026-03-15 20:01:57,449 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 20:01:57,450 - aiogram.dispatcher - WARNING - Sleep for 5.074442 seconds and try again... (tryings = 13, bot id = 8569473872)
+2026-03-15 20:03:02,599 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 20:03:02,599 - aiogram.dispatcher - WARNING - Sleep for 5.028728 seconds and try again... (tryings = 14, bot id = 8569473872)
+2026-03-15 20:04:07,688 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 20:04:07,689 - aiogram.dispatcher - WARNING - Sleep for 4.921693 seconds and try again... (tryings = 15, bot id = 8569473872)
+2026-03-15 20:05:12,670 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 20:05:12,671 - aiogram.dispatcher - WARNING - Sleep for 4.972677 seconds and try again... (tryings = 16, bot id = 8569473872)
+2026-03-15 20:06:17,710 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 20:06:17,710 - aiogram.dispatcher - WARNING - Sleep for 4.962223 seconds and try again... (tryings = 17, bot id = 8569473872)
+2026-03-15 20:07:22,736 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 20:07:22,736 - aiogram.dispatcher - WARNING - Sleep for 4.835132 seconds and try again... (tryings = 18, bot id = 8569473872)
+2026-03-15 20:08:38,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 20:08:38,306 - aiogram.dispatcher - WARNING - Sleep for 4.872756 seconds and try again... (tryings = 19, bot id = 8569473872)
+2026-03-15 20:09:43,316 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 20:09:43,317 - aiogram.dispatcher - WARNING - Sleep for 4.885651 seconds and try again... (tryings = 20, bot id = 8569473872)
+2026-03-15 20:10:58,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 20:10:58,307 - aiogram.dispatcher - WARNING - Sleep for 5.018524 seconds and try again... (tryings = 21, bot id = 8569473872)
+2026-03-15 20:12:03,381 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 20:12:03,382 - aiogram.dispatcher - WARNING - Sleep for 5.012212 seconds and try again... (tryings = 22, bot id = 8569473872)
+2026-03-15 20:13:08,456 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 20:13:08,457 - aiogram.dispatcher - WARNING - Sleep for 5.054132 seconds and try again... (tryings = 23, bot id = 8569473872)
+2026-03-15 20:14:13,588 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 20:14:13,590 - aiogram.dispatcher - WARNING - Sleep for 4.938508 seconds and try again... (tryings = 24, bot id = 8569473872)
+2026-03-15 20:15:29,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 20:15:29,305 - aiogram.dispatcher - WARNING - Sleep for 5.007341 seconds and try again... (tryings = 25, bot id = 8569473872)
+2026-03-15 20:15:54,515 - aiogram.dispatcher - INFO - Connection established (tryings = 26, bot id = 8569473872)
+2026-03-15 20:20:25,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 20:20:25,305 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 20:21:37,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 20:21:37,305 - aiogram.dispatcher - WARNING - Sleep for 1.144358 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 20:22:38,505 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 20:22:38,506 - aiogram.dispatcher - WARNING - Sleep for 1.511696 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 20:23:40,080 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 20:23:40,080 - aiogram.dispatcher - WARNING - Sleep for 1.945197 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 20:24:42,084 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 20:24:42,085 - aiogram.dispatcher - WARNING - Sleep for 2.619789 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 20:25:55,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 20:25:55,305 - aiogram.dispatcher - WARNING - Sleep for 3.356366 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 20:27:09,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 20:27:09,305 - aiogram.dispatcher - WARNING - Sleep for 4.347368 seconds and try again... (tryings = 6, bot id = 8569473872)
+2026-03-15 20:28:24,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 20:28:24,305 - aiogram.dispatcher - WARNING - Sleep for 5.087060 seconds and try again... (tryings = 7, bot id = 8569473872)
+2026-03-15 20:29:40,306 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 20:29:40,308 - aiogram.dispatcher - WARNING - Sleep for 5.046072 seconds and try again... (tryings = 8, bot id = 8569473872)
+2026-03-15 20:30:56,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 20:30:56,306 - aiogram.dispatcher - WARNING - Sleep for 5.118882 seconds and try again... (tryings = 9, bot id = 8569473872)
+2026-03-15 20:32:12,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 20:32:12,305 - aiogram.dispatcher - WARNING - Sleep for 4.910517 seconds and try again... (tryings = 10, bot id = 8569473872)
+2026-03-15 20:33:27,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 20:33:27,305 - aiogram.dispatcher - WARNING - Sleep for 5.148011 seconds and try again... (tryings = 11, bot id = 8569473872)
+2026-03-15 20:34:32,519 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 20:34:32,522 - aiogram.dispatcher - WARNING - Sleep for 5.166576 seconds and try again... (tryings = 12, bot id = 8569473872)
+2026-03-15 20:35:48,305 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 20:35:48,306 - aiogram.dispatcher - WARNING - Sleep for 5.064568 seconds and try again... (tryings = 13, bot id = 8569473872)
+2026-03-15 20:37:04,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 20:37:04,304 - aiogram.dispatcher - WARNING - Sleep for 4.906136 seconds and try again... (tryings = 14, bot id = 8569473872)
+2026-03-15 20:38:19,306 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 20:38:19,347 - aiogram.dispatcher - WARNING - Sleep for 4.743733 seconds and try again... (tryings = 15, bot id = 8569473872)
+2026-03-15 20:39:24,153 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 20:39:24,153 - aiogram.dispatcher - WARNING - Sleep for 4.971399 seconds and try again... (tryings = 16, bot id = 8569473872)
+2026-03-15 20:40:30,087 - aiogram.dispatcher - INFO - Connection established (tryings = 17, bot id = 8569473872)
+2026-03-15 20:41:54,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 20:41:54,304 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 20:42:42,986 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8569473872)
+2026-03-15 20:45:15,849 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-03-15 20:45:15,850 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 20:45:44,749 - aiogram.dispatcher - INFO - Connection established (tryings = 1, bot id = 8569473872)
+2026-03-15 20:49:24,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 20:49:24,306 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8569473872)
+2026-03-15 20:50:36,304 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-03-15 20:50:36,304 - aiogram.dispatcher - WARNING - Sleep for 1.270498 seconds and try again... (tryings = 1, bot id = 8569473872)
+2026-03-15 20:50:50,098 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Указанное сетевое имя более недоступно]
+2026-03-15 20:50:50,100 - aiogram.dispatcher - WARNING - Sleep for 1.568455 seconds and try again... (tryings = 2, bot id = 8569473872)
+2026-03-15 20:51:52,007 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [None]
+2026-03-15 20:51:52,008 - aiogram.dispatcher - WARNING - Sleep for 2.006620 seconds and try again... (tryings = 3, bot id = 8569473872)
+2026-03-15 20:51:54,021 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:51:54,055 - aiogram.dispatcher - WARNING - Sleep for 2.371052 seconds and try again... (tryings = 4, bot id = 8569473872)
+2026-03-15 20:51:56,434 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:51:56,439 - aiogram.dispatcher - WARNING - Sleep for 3.029400 seconds and try again... (tryings = 5, bot id = 8569473872)
+2026-03-15 20:51:59,475 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:51:59,478 - aiogram.dispatcher - WARNING - Sleep for 3.917163 seconds and try again... (tryings = 6, bot id = 8569473872)
+2026-03-15 20:52:03,409 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:52:03,450 - aiogram.dispatcher - WARNING - Sleep for 5.035896 seconds and try again... (tryings = 7, bot id = 8569473872)
+2026-03-15 20:52:08,491 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:52:08,493 - aiogram.dispatcher - WARNING - Sleep for 4.947380 seconds and try again... (tryings = 8, bot id = 8569473872)
+2026-03-15 20:52:13,445 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:52:13,446 - aiogram.dispatcher - WARNING - Sleep for 5.196525 seconds and try again... (tryings = 9, bot id = 8569473872)
+2026-03-15 20:52:18,648 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:52:18,744 - aiogram.dispatcher - WARNING - Sleep for 4.912459 seconds and try again... (tryings = 10, bot id = 8569473872)
+2026-03-15 20:52:23,663 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:52:23,664 - aiogram.dispatcher - WARNING - Sleep for 5.040223 seconds and try again... (tryings = 11, bot id = 8569473872)
+2026-03-15 20:52:28,711 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:52:28,712 - aiogram.dispatcher - WARNING - Sleep for 5.139932 seconds and try again... (tryings = 12, bot id = 8569473872)
+2026-03-15 20:52:33,857 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:52:33,858 - aiogram.dispatcher - WARNING - Sleep for 4.803992 seconds and try again... (tryings = 13, bot id = 8569473872)
+2026-03-15 20:52:38,741 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:52:38,742 - aiogram.dispatcher - WARNING - Sleep for 4.938947 seconds and try again... (tryings = 14, bot id = 8569473872)
+2026-03-15 20:52:43,687 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:52:43,688 - aiogram.dispatcher - WARNING - Sleep for 4.912788 seconds and try again... (tryings = 15, bot id = 8569473872)
+2026-03-15 20:52:48,608 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:52:48,609 - aiogram.dispatcher - WARNING - Sleep for 5.120186 seconds and try again... (tryings = 16, bot id = 8569473872)
+2026-03-15 20:52:53,736 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:52:53,737 - aiogram.dispatcher - WARNING - Sleep for 4.958183 seconds and try again... (tryings = 17, bot id = 8569473872)
+2026-03-15 20:52:58,701 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:52:58,717 - aiogram.dispatcher - WARNING - Sleep for 5.038041 seconds and try again... (tryings = 18, bot id = 8569473872)
+2026-03-15 20:53:03,760 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:53:03,761 - aiogram.dispatcher - WARNING - Sleep for 5.132015 seconds and try again... (tryings = 19, bot id = 8569473872)
+2026-03-15 20:53:08,899 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:53:08,901 - aiogram.dispatcher - WARNING - Sleep for 5.100160 seconds and try again... (tryings = 20, bot id = 8569473872)
+2026-03-15 20:53:14,005 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:53:14,007 - aiogram.dispatcher - WARNING - Sleep for 4.799831 seconds and try again... (tryings = 21, bot id = 8569473872)
+2026-03-15 20:53:18,812 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:53:18,813 - aiogram.dispatcher - WARNING - Sleep for 5.112467 seconds and try again... (tryings = 22, bot id = 8569473872)
+2026-03-15 20:53:23,930 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:53:23,931 - aiogram.dispatcher - WARNING - Sleep for 5.013442 seconds and try again... (tryings = 23, bot id = 8569473872)
+2026-03-15 20:53:28,952 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:53:28,957 - aiogram.dispatcher - WARNING - Sleep for 4.950676 seconds and try again... (tryings = 24, bot id = 8569473872)
+2026-03-15 20:53:33,912 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:53:33,913 - aiogram.dispatcher - WARNING - Sleep for 5.071529 seconds and try again... (tryings = 25, bot id = 8569473872)
+2026-03-15 20:53:38,989 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:53:38,990 - aiogram.dispatcher - WARNING - Sleep for 5.059579 seconds and try again... (tryings = 26, bot id = 8569473872)
+2026-03-15 20:53:44,061 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:53:44,062 - aiogram.dispatcher - WARNING - Sleep for 5.103588 seconds and try again... (tryings = 27, bot id = 8569473872)
+2026-03-15 20:53:49,173 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:53:49,177 - aiogram.dispatcher - WARNING - Sleep for 5.017792 seconds and try again... (tryings = 28, bot id = 8569473872)
+2026-03-15 20:53:54,201 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:53:54,203 - aiogram.dispatcher - WARNING - Sleep for 5.224322 seconds and try again... (tryings = 29, bot id = 8569473872)
+2026-03-15 20:53:59,434 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:53:59,447 - aiogram.dispatcher - WARNING - Sleep for 4.967727 seconds and try again... (tryings = 30, bot id = 8569473872)
+2026-03-15 20:54:04,423 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:54:04,516 - aiogram.dispatcher - WARNING - Sleep for 4.925047 seconds and try again... (tryings = 31, bot id = 8569473872)
+2026-03-15 20:54:09,464 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:54:09,506 - aiogram.dispatcher - WARNING - Sleep for 4.865827 seconds and try again... (tryings = 32, bot id = 8569473872)
+2026-03-15 20:54:14,386 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [Multiple exceptions: [WinError 1232] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows, [WinError 1231] Сетевая папка недоступна. За информацией о разрешении проблем в сети обратитесь к справочной системе Windows]
+2026-03-15 20:54:14,388 - aiogram.dispatcher - WARNING - Sleep for 4.959972 seconds and try again... (tryings = 33, bot id = 8569473872)
